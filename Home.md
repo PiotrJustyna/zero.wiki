@@ -16,7 +16,12 @@ Zero is a silly little realtime rendering project I'm working on in my spare tim
 
 in a sort-of-real-life project. I have always enjoyed playing with real-time rendering and Haskell, so one day this silly little idea dawned on me: why not combine both of them and actually write something that lives and breathes? Zero is just that - let's see what it evolves into :smile: 
 
-# Sample Images
+
+## Linux
 
 ![lines and normals - cube](https://raw.githubusercontent.com/PiotrJustyna/zero/master/images/17.png)
 ![lines and normals - tetrahedron](https://raw.githubusercontent.com/PiotrJustyna/zero/master/images/18.png)
+
+## Windows
+
+![lines and normals - tetrahedron](https://raw.githubusercontent.com/PiotrJustyna/zero/master/images/19.png)
